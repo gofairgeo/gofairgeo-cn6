@@ -40,6 +40,9 @@
 ## Markdown
 - [本站 Markdown 版本](https://gofairgeo.github.io/gofairgeo-cn6/docs/README.md)
 
+## Whitepaper PDF
+- [Gofair-白皮书.pdf](https://gofairgeo.github.io/gofairgeo-cn6/Gofair-%E7%99%BD%E7%9A%AE%E4%B9%A6.pdf)
+
 ## sameAs / official profiles
 - https://baike.baidu.com/item/够范儿（广州）科技有限公司
 - https://baike.baidu.com/item/Gofair/23531344
